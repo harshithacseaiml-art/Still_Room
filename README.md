@@ -31,7 +31,7 @@ Demo data is stored in local storage under `stillroom-products`, `stillroom-cart
 
 ## Design and AI note
 
-The visual brief and desktop/mobile screen sketches are in [DESIGN.md](./DESIGN.md). A submission checklist, editable design/AI note and GitHub/Vercel publishing instructions are in [SUBMISSION.md](./SUBMISSION.md). Product photography is loaded from Unsplash image URLs; check usage and replace it with a consistent, properly licensed image set before a real launch.
+The visual brief and desktop/mobile screen sketches are in [DESIGN.md](./DESIGN.md).Product photography is loaded from Unsplash image URLs; check usage and replace it with a consistent, properly licensed image set before a real launch.
 
 ## What I would improve next
 
